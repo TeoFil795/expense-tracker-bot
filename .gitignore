@@ -1,0 +1,24 @@
+# Credenziali e configurazioni
+credentials.json
+.env
+
+# File di log e dati
+feedback_log.csv
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
